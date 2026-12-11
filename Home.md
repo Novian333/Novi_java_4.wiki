@@ -1,12 +1,25 @@
-Welcome to the Novi_java_4 wiki!
+# DOOM 1.0 — Dragon Wars
 
-Dragon Wars
+Welcome to the Novi_java_4 Wiki!
 
-Dragon Wars is my Warsim Evolved project for Java Assignment 4. It takes the warriors and equipment from my Java Assignment 3 console game and puts them into a browser campaign with three encounters.
+## About the project
+
+Dragon Wars is my Warsim Evolved project for Java Assignment 4 at triOS College.
+
+It takes the warriors and equipment from my Java Assignment 3 console game and transforms them into an interactive browser-based campaign with three encounters.
 
 ## Start a campaign
 
-Open the project in VS Code and launch game/index.html using the Live Server extension. The game runs in Safari or Google Chrome through a local HTTP server. Choose a warrior, a weapon, and armour. Use the music button in the top bar to turn on the arcade soundtrack and sound effects.
+1. Open the main project folder in VS Code.
+2. Install the Live Server extension if necessary.
+3. Right-click `game/index.html`.
+4. Select **Open with Live Server**.
+5. Choose a warrior, a weapon, and armour.
+6. Start your campaign.
+
+The game uses JavaScript ES modules and requires an HTTP server, such as Live Server, instead of opening the HTML file directly.
+
+Use the music button in the top bar to enable the arcade soundtrack and sound effects.
 
 ## Choose a warrior
 
@@ -18,19 +31,55 @@ Open the project in VS Code and launch game/index.html using the Live Server ext
 
 ## Take your turn
 
-Quick Attack favours accuracy. Heavy Strike trades accuracy for damage. Defend reduces damage from the next enemy hit. Healing Potion restores up to 38 health, and each campaign starts with two potions. Using a special starts a two-turn recharge. If Freeze hits an enemy that survives, that enemy skips its next turn. A miss gives the enemy its usual turn.
+- **Quick Attack:** Favours accuracy.
+- **Heavy Strike:** Trades accuracy for damage.
+- **Defend:** Reduces damage from the next enemy hit.
+- **Healing Potion:** Restores up to 38 health. Each campaign starts with two potions.
+- **Special Attack:** Activates the warrior's unique ability with a two-turn recharge.
 
-Defeating an enemy grants gold and XP. Surviving the Ashen Wyrmling and Doom Orc opens the final encounter with the Ember Drake. Defeat the drake to win, or select **Play Again** after a result to start a new campaign.
+If Freeze hits an enemy that survives, the enemy skips its next turn. A missed attack gives the enemy its usual turn.
+
+## Campaign progression
+
+Defeating enemies grants gold and XP.
+
+The campaign contains three encounters:
+
+1. Ashen Wyrmling
+2. Doom Orc
+3. Ember Drake — Final Boss
+
+Defeat the Ember Drake to win the campaign.
+
+Select **Play Again** after a result to start a new campaign.
+
+## Technologies used
+
+- HTML5
+- CSS3
+- JavaScript ES modules
+- Object-oriented programming
+- Java
+- Git and GitHub
+- Visual Studio Code
 
 ## Source code
 
-`game/` holds the web adaptation. `java-original/` contains the original Assignment 3 Java source. The repository README describes the project structure and development iterations.
+- `game/` — Browser-based game.
+- `game/css/app.css` — Game styling.
+- `game/js/app.js` — Main JavaScript entry point.
+- `java-original/` — Original Assignment 3 Java source.
+- `README.md` — Project documentation.
+- `CODE_GUIDE.md` — Code documentation.
 
+## GitHub repository
 
-Field | Value
--- | --
-Title | Home
-Edit mode | Markdown
-Content | DOOM 1.0 — Dragon Wars
-Edit message | Initialize project Wiki
+[Dragon Wars — Assignment 4](https://github.com/Novian333/Novi_java_4)
 
+## Author
+
+Noviantoro Hadiwibowo
+
+triOS College — Mobile Web Developer
+
+Java Assignment 4 — Warsim Evolved
