@@ -6,7 +6,7 @@ Dragon Wars is my Warsim Evolved project for Java Assignment 4. It takes the war
 
 ## Start a campaign
 
-Open `game/index.html` directly in Chrome or with VS Code Live Server. Choose a warrior, a weapon, and armour. Use the music button in the top bar to turn on the arcade soundtrack and sound effects.
+Open the project in VS Code and launch game/index.html using the Live Server extension. The game runs in Safari or Google Chrome through a local HTTP server. Choose a warrior, a weapon, and armour. Use the music button in the top bar to turn on the arcade soundtrack and sound effects.
 
 ## Choose a warrior
 
